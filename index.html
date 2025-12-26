@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <section id="header">
+        <h1>Multi-Utility Dashboard</h1>
+    </section>
+    <section id="body">
+        <div class="quotes">
+            <div class="insideHeader" id="quotesheader">
+                <h2>Quotes</h2>
+            </div>
+            <div class="quotesBody">
+                <p class="quotesP"></p>
+                <button class="btn1">Show Quotes</button>
+            </div>
+        </div>
+        <div class="randomJoke">
+            <div class="insideHeader" id="randomjokeheader">
+                <h2>Random Joke</h2>
+            </div>
+            <div class="randomBody">
+                <p class="randomBodyP"></p>
+                <button class="btn2">Show Jokes</button>
+            </div>
+        </div>
+        <div class="dictionary">
+            <div class="insideHeader" id="dictionaryheader">
+                <h2>Dictionary</h2>
+            </div>
+            <div class="dictionaryBody">
+                <input placeholder="Find about word" class="dictionaryinput">
+                <button class="dictionaryButton">Search</button>
+            </div>
+            <p class="dicP"></p>
+            
+        </div>
+        <div class="randomCat">
+            <div class="insideHeader" id="randomcatheader">
+                <h2>Random Cat</h2>
+            </div>
+            <div class="CatBody">
+                <p class="catfactP"></p>
+                <button class="catfactButton">Show Cat Fact</button>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
